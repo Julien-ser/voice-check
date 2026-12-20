@@ -1,0 +1,2996 @@
+[
+{
+"set": "InTheWild",
+"id": "ITW_10613",
+"fake": 0,
+"system": null,
+"variant": "original",
+"score": 2.225,
+"verdict": "real",
+"seconds": 2.482
+},
+{
+"set": "InTheWild",
+"id": "ITW_10617",
+"fake": 1,
+"system": null,
+"variant": "original",
+"score": -3.835,
+"verdict": "fake",
+"seconds": 1.636
+},
+{
+"set": "InTheWild",
+"id": "ITW_10611",
+"fake": 0,
+"system": null,
+"variant": "original",
+"score": 3.101,
+"verdict": "real",
+"seconds": 3.281
+},
+{
+"set": "InTheWild",
+"id": "ITW_10618",
+"fake": 0,
+"system": null,
+"variant": "original",
+"score": 2.481,
+"verdict": "real",
+"seconds": 1.463
+},
+{
+"set": "InTheWild",
+"id": "ITW_26919",
+"fake": 0,
+"system": null,
+"variant": "original",
+"score": 2.154,
+"verdict": "real",
+"seconds": 1.701
+},
+{
+"set": "InTheWild",
+"id": "ITW_26912",
+"fake": 0,
+"system": null,
+"variant": "original",
+"score": 2.506,
+"verdict": "real",
+"seconds": 3.909
+},
+{
+"set": "InTheWild",
+"id": "ITW_26916",
+"fake": 0,
+"system": null,
+"variant": "original",
+"score": 2.952,
+"verdict": "real",
+"seconds": 2.613
+},
+{
+"set": "InTheWild",
+"id": "ITW_26915",
+"fake": 0,
+"system": null,
+"variant": "original",
+"score": 2.541,
+"verdict": "real",
+"seconds": 4.36
+},
+{
+"set": "InTheWild",
+"id": "ITW_1908",
+"fake": 1,
+"system": null,
+"variant": "original",
+"score": -8.027,
+"verdict": "fake",
+"seconds": 6.175
+},
+{
+"set": "InTheWild",
+"id": "ITW_1903",
+"fake": 0,
+"system": null,
+"variant": "original",
+"score": 2.185,
+"verdict": "real",
+"seconds": 17.946
+},
+{
+"set": "InTheWild",
+"id": "ITW_1900",
+"fake": 1,
+"system": null,
+"variant": "original",
+"score": -7.511,
+"verdict": "fake",
+"seconds": 6.487
+},
+{
+"set": "InTheWild",
+"id": "ITW_1907",
+"fake": 0,
+"system": null,
+"variant": "original",
+"score": 2.146,
+"verdict": "real",
+"seconds": 3.606
+},
+{
+"set": "InTheWild",
+"id": "ITW_14215",
+"fake": 0,
+"system": null,
+"variant": "original",
+"score": 2.194,
+"verdict": "real",
+"seconds": 5.507
+},
+{
+"set": "InTheWild",
+"id": "ITW_14210",
+"fake": 0,
+"system": null,
+"variant": "original",
+"score": 2.23,
+"verdict": "real",
+"seconds": 2.352
+},
+{
+"set": "InTheWild",
+"id": "ITW_14212",
+"fake": 0,
+"system": null,
+"variant": "original",
+"score": 1.24,
+"verdict": "real",
+"seconds": 2.225
+},
+{
+"set": "InTheWild",
+"id": "ITW_14209",
+"fake": 0,
+"system": null,
+"variant": "original",
+"score": 1.201,
+"verdict": "real",
+"seconds": 2.829
+},
+{
+"set": "InTheWild",
+"id": "ITW_18062",
+"fake": 0,
+"system": null,
+"variant": "original",
+"score": 2.927,
+"verdict": "real",
+"seconds": 1.816
+},
+{
+"set": "InTheWild",
+"id": "ITW_18056",
+"fake": 0,
+"system": null,
+"variant": "original",
+"score": 2.901,
+"verdict": "real",
+"seconds": 1.862
+},
+{
+"set": "InTheWild",
+"id": "ITW_18057",
+"fake": 0,
+"system": null,
+"variant": "original",
+"score": 1.761,
+"verdict": "real",
+"seconds": 2.053
+},
+{
+"set": "InTheWild",
+"id": "ITW_18063",
+"fake": 0,
+"system": null,
+"variant": "original",
+"score": 1.297,
+"verdict": "real",
+"seconds": 6.638
+},
+{
+"set": "InTheWild",
+"id": "ITW_20673",
+"fake": 0,
+"system": null,
+"variant": "original",
+"verdict": "refused"
+},
+{
+"set": "InTheWild",
+"id": "ITW_20664",
+"fake": 0,
+"system": null,
+"variant": "original",
+"score": 3.167,
+"verdict": "real",
+"seconds": 3.201
+},
+{
+"set": "InTheWild",
+"id": "ITW_20670",
+"fake": 0,
+"system": null,
+"variant": "original",
+"score": 2.511,
+"verdict": "real",
+"seconds": 1.862
+},
+{
+"set": "InTheWild",
+"id": "ITW_7251",
+"fake": 1,
+"system": null,
+"variant": "original",
+"score": -7.891,
+"verdict": "fake",
+"seconds": 7.739
+},
+{
+"set": "InTheWild",
+"id": "ITW_13736",
+"fake": 1,
+"system": null,
+"variant": "original",
+"score": -7.478,
+"verdict": "fake",
+"seconds": 3.665
+},
+{
+"set": "InTheWild",
+"id": "ITW_13735",
+"fake": 1,
+"system": null,
+"variant": "original",
+"score": -7.484,
+"verdict": "fake",
+"seconds": 6.24
+},
+{
+"set": "InTheWild",
+"id": "ITW_23335",
+"fake": 1,
+"system": null,
+"variant": "original",
+"score": -7.873,
+"verdict": "fake",
+"seconds": 10.96
+},
+{
+"set": "InTheWild",
+"id": "ITW_22303",
+"fake": 1,
+"system": null,
+"variant": "original",
+"score": -8.295,
+"verdict": "fake",
+"seconds": 4.56
+},
+{
+"set": "InTheWild",
+"id": "ITW_22301",
+"fake": 1,
+"system": null,
+"variant": "original",
+"score": -4.033,
+"verdict": "fake",
+"seconds": 1.397
+},
+{
+"set": "InTheWild",
+"id": "ITW_19194",
+"fake": 1,
+"system": null,
+"variant": "original",
+"score": -7.851,
+"verdict": "fake",
+"seconds": 9.881
+},
+{
+"set": "InTheWild",
+"id": "ITW_19192",
+"fake": 1,
+"system": null,
+"variant": "original",
+"score": -6.822,
+"verdict": "fake",
+"seconds": 1.876
+},
+{
+"set": "InTheWild",
+"id": "ITW_19191",
+"fake": 1,
+"system": null,
+"variant": "original",
+"score": -7.796,
+"verdict": "fake",
+"seconds": 18.02
+},
+{
+"set": "InTheWild",
+"id": "ITW_19188",
+"fake": 1,
+"system": null,
+"variant": "original",
+"score": -7.817,
+"verdict": "fake",
+"seconds": 1.874
+},
+{
+"set": "InTheWild",
+"id": "ITW_26031",
+"fake": 1,
+"system": null,
+"variant": "original",
+"score": -7.182,
+"verdict": "fake",
+"seconds": 1.855
+},
+{
+"set": "InTheWild",
+"id": "ITW_26034",
+"fake": 1,
+"system": null,
+"variant": "original",
+"score": -7.461,
+"verdict": "fake",
+"seconds": 7.856
+},
+{
+"set": "InTheWild",
+"id": "ITW_9846",
+"fake": 1,
+"system": null,
+"variant": "original",
+"score": -7.145,
+"verdict": "fake",
+"seconds": 1.676
+},
+{
+"set": "InTheWild",
+"id": "ITW_9843",
+"fake": 1,
+"system": null,
+"variant": "original",
+"score": -6.93,
+"verdict": "fake",
+"seconds": 2.135
+},
+{
+"set": "InTheWild",
+"id": "ITW_14708",
+"fake": 1,
+"system": null,
+"variant": "original",
+"score": -7.429,
+"verdict": "fake",
+"seconds": 15.522
+},
+{
+"set": "InTheWild",
+"id": "ITW_14715",
+"fake": 1,
+"system": null,
+"variant": "original",
+"score": -7.273,
+"verdict": "fake",
+"seconds": 5.371
+},
+{
+"set": "InTheWild",
+"id": "ITW_14716",
+"fake": 1,
+"system": null,
+"variant": "original",
+"score": -8.136,
+"verdict": "fake",
+"seconds": 4.406
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_2300_131720_000024_000004",
+"fake": 0,
+"system": "real_samples",
+"variant": "original",
+"score": 3.275,
+"verdict": "real",
+"seconds": 9.32
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_2300_131720_000025_000006",
+"fake": 0,
+"system": "real_samples",
+"variant": "original",
+"score": 3.497,
+"verdict": "real",
+"seconds": 8.13
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_2300_131720_000026_000001",
+"fake": 0,
+"system": "real_samples",
+"variant": "original",
+"score": 3.44,
+"verdict": "real",
+"seconds": 9.85
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_2300_131720_000025_000002",
+"fake": 0,
+"system": "real_samples",
+"variant": "original",
+"score": 3.035,
+"verdict": "real",
+"seconds": 3.96
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_2300_131720_000030_000000",
+"fake": 0,
+"system": "real_samples",
+"variant": "original",
+"score": 3.089,
+"verdict": "real",
+"seconds": 11.77
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_2300_131720_000030_000001",
+"fake": 0,
+"system": "real_samples",
+"variant": "original",
+"score": 3.633,
+"verdict": "real",
+"seconds": 6.65
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_2300_131720_000032_000004",
+"fake": 0,
+"system": "real_samples",
+"variant": "original",
+"score": 3.299,
+"verdict": "real",
+"seconds": 10.02
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_2300_131720_000030_000003",
+"fake": 0,
+"system": "real_samples",
+"variant": "original",
+"score": 2.958,
+"verdict": "real",
+"seconds": 5.28
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_7127_75946_000016_000000",
+"fake": 0,
+"system": "real_samples",
+"variant": "original",
+"score": 2.024,
+"verdict": "real",
+"seconds": 6.58
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_7127_75946_000023_000002",
+"fake": 0,
+"system": "real_samples",
+"variant": "original",
+"score": 2.74,
+"verdict": "real",
+"seconds": 14.06
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_7127_75946_000024_000001",
+"fake": 0,
+"system": "real_samples",
+"variant": "original",
+"score": 1.969,
+"verdict": "real",
+"seconds": 7.63
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_7021_85628_000007_000000",
+"fake": 0,
+"system": "real_samples",
+"variant": "original",
+"score": 3.4,
+"verdict": "real",
+"seconds": 11.01
+},
+{
+"set": "SONAR",
+"id": "SONAR_xTTS_1995_48",
+"fake": 1,
+"system": "xTTS",
+"variant": "original",
+"score": -8.287,
+"verdict": "fake",
+"seconds": 7.19
+},
+{
+"set": "SONAR",
+"id": "SONAR_xTTS_1995_6",
+"fake": 1,
+"system": "xTTS",
+"variant": "original",
+"score": -8.265,
+"verdict": "fake",
+"seconds": 6.593
+},
+{
+"set": "SONAR",
+"id": "SONAR_xTTS_1995_9",
+"fake": 1,
+"system": "xTTS",
+"variant": "original",
+"score": -8.041,
+"verdict": "fake",
+"seconds": 6.252
+},
+{
+"set": "SONAR",
+"id": "SONAR_xTTS_1995_7",
+"fake": 1,
+"system": "xTTS",
+"variant": "original",
+"score": -8.397,
+"verdict": "fake",
+"seconds": 5.75
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_5639_40744_000009_000001",
+"fake": 0,
+"system": "real_samples",
+"variant": "original",
+"score": 3.182,
+"verdict": "real",
+"seconds": 11.26
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_5639_40744_000008_000002",
+"fake": 0,
+"system": "real_samples",
+"variant": "original",
+"score": 2.975,
+"verdict": "real",
+"seconds": 8.96
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_5639_40744_000010_000005",
+"fake": 0,
+"system": "real_samples",
+"variant": "original",
+"score": 2.856,
+"verdict": "real",
+"seconds": 4.16
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_5639_40744_000011_000001",
+"fake": 0,
+"system": "real_samples",
+"variant": "original",
+"score": 3.533,
+"verdict": "real",
+"seconds": 11.18
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_4077_13751_000015_000001",
+"fake": 0,
+"system": "real_samples",
+"variant": "original",
+"score": 3.617,
+"verdict": "real",
+"seconds": 4.94
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_4077_13751_000010_000000",
+"fake": 0,
+"system": "real_samples",
+"variant": "original",
+"score": 3.747,
+"verdict": "real",
+"seconds": 11.19
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_4077_13751_000014_000008",
+"fake": 0,
+"system": "real_samples",
+"variant": "original",
+"score": 3.173,
+"verdict": "real",
+"seconds": 12.42
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_4077_13751_000011_000000",
+"fake": 0,
+"system": "real_samples",
+"variant": "original",
+"score": 3.561,
+"verdict": "real",
+"seconds": 17.26
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_1580_141083_000006_000000",
+"fake": 0,
+"system": "real_samples",
+"variant": "original",
+"score": 3.022,
+"verdict": "real",
+"seconds": 5.42
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_1580_141083_000008_000004",
+"fake": 0,
+"system": "real_samples",
+"variant": "original",
+"score": 3.196,
+"verdict": "real",
+"seconds": 5.06
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_1580_141083_000008_000001",
+"fake": 0,
+"system": "real_samples",
+"variant": "original",
+"score": 3.728,
+"verdict": "real",
+"seconds": 3.55
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_1580_141083_000006_000001",
+"fake": 0,
+"system": "real_samples",
+"variant": "original",
+"score": 2.798,
+"verdict": "real",
+"seconds": 5.85
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_4507_16021_000020_000000",
+"fake": 0,
+"system": "real_samples",
+"variant": "original",
+"score": 3.368,
+"verdict": "real",
+"seconds": 10.79
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_4507_16021_000022_000001",
+"fake": 0,
+"system": "real_samples",
+"variant": "original",
+"score": 3.936,
+"verdict": "real",
+"seconds": 3.16
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_4507_16021_000017_000000",
+"fake": 0,
+"system": "real_samples",
+"variant": "original",
+"score": 3.582,
+"verdict": "real",
+"seconds": 3.47
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_4507_16021_000022_000004",
+"fake": 0,
+"system": "real_samples",
+"variant": "original",
+"score": 3.526,
+"verdict": "real",
+"seconds": 10.39
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_8463_287645_000022_000004",
+"fake": 0,
+"system": "real_samples",
+"variant": "original",
+"score": 3.519,
+"verdict": "real",
+"seconds": 3.94
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_8463_287645_000022_000001",
+"fake": 0,
+"system": "real_samples",
+"variant": "original",
+"score": 3.362,
+"verdict": "real",
+"seconds": 5.58
+},
+{
+"set": "SONAR",
+"id": "SONAR_OpenAI_onyx_75",
+"fake": 1,
+"system": "OpenAI",
+"variant": "original",
+"score": -4.649,
+"verdict": "fake",
+"seconds": 3.024
+},
+{
+"set": "SONAR",
+"id": "SONAR_OpenAI_onyx_76",
+"fake": 1,
+"system": "OpenAI",
+"variant": "original",
+"score": -4.457,
+"verdict": "fake",
+"seconds": 3.432
+},
+{
+"set": "SONAR",
+"id": "SONAR_OpenAI_onyx_80",
+"fake": 1,
+"system": "OpenAI",
+"variant": "original",
+"score": -4.297,
+"verdict": "fake",
+"seconds": 4.32
+},
+{
+"set": "SONAR",
+"id": "SONAR_OpenAI_onyx_73",
+"fake": 1,
+"system": "OpenAI",
+"variant": "original",
+"score": -3.355,
+"verdict": "fake",
+"seconds": 3.12
+},
+{
+"set": "SONAR",
+"id": "SONAR_AudioGen_25",
+"fake": 1,
+"system": "AudioGen",
+"variant": "original",
+"score": -5.655,
+"verdict": "fake",
+"seconds": 5.0
+},
+{
+"set": "SONAR",
+"id": "SONAR_AudioGen_29",
+"fake": 1,
+"system": "AudioGen",
+"variant": "original",
+"score": -5.62,
+"verdict": "fake",
+"seconds": 5.0
+},
+{
+"set": "SONAR",
+"id": "SONAR_AudioGen_28",
+"fake": 1,
+"system": "AudioGen",
+"variant": "original",
+"score": -1.967,
+"verdict": "unsure",
+"seconds": 5.0
+},
+{
+"set": "SONAR",
+"id": "SONAR_AudioGen_27",
+"fake": 1,
+"system": "AudioGen",
+"variant": "original",
+"score": -4.918,
+"verdict": "fake",
+"seconds": 5.0
+},
+{
+"set": "SONAR",
+"id": "SONAR_xTTS_3526_49",
+"fake": 1,
+"system": "xTTS",
+"variant": "original",
+"score": -7.129,
+"verdict": "fake",
+"seconds": 5.473
+},
+{
+"set": "SONAR",
+"id": "SONAR_xTTS_3526_47",
+"fake": 1,
+"system": "xTTS",
+"variant": "original",
+"score": -6.98,
+"verdict": "fake",
+"seconds": 6.262
+},
+{
+"set": "SONAR",
+"id": "SONAR_xTTS_3526_5",
+"fake": 1,
+"system": "xTTS",
+"variant": "original",
+"score": -7.37,
+"verdict": "fake",
+"seconds": 5.75
+},
+{
+"set": "SONAR",
+"id": "SONAR_xTTS_3526_44",
+"fake": 1,
+"system": "xTTS",
+"variant": "original",
+"score": -7.186,
+"verdict": "fake",
+"seconds": 6.081
+},
+{
+"set": "SONAR",
+"id": "SONAR_OpenAI_shimmer_37",
+"fake": 1,
+"system": "OpenAI",
+"variant": "original",
+"score": -3.741,
+"verdict": "fake",
+"seconds": 3.528
+},
+{
+"set": "SONAR",
+"id": "SONAR_OpenAI_shimmer_39",
+"fake": 1,
+"system": "OpenAI",
+"variant": "original",
+"score": -3.783,
+"verdict": "fake",
+"seconds": 3.672
+},
+{
+"set": "SONAR",
+"id": "SONAR_OpenAI_shimmer_42",
+"fake": 1,
+"system": "OpenAI",
+"variant": "original",
+"score": -3.252,
+"verdict": "fake",
+"seconds": 3.984
+},
+{
+"set": "SONAR",
+"id": "SONAR_OpenAI_shimmer_44",
+"fake": 1,
+"system": "OpenAI",
+"variant": "original",
+"score": -4.211,
+"verdict": "fake",
+"seconds": 3.192
+},
+{
+"set": "SONAR",
+"id": "SONAR_OpenAI_fable_13",
+"fake": 1,
+"system": "OpenAI",
+"variant": "original",
+"score": -3.072,
+"verdict": "fake",
+"seconds": 3.936
+},
+{
+"set": "SONAR",
+"id": "SONAR_OpenAI_fable_0",
+"fake": 1,
+"system": "OpenAI",
+"variant": "original",
+"score": -4.526,
+"verdict": "fake",
+"seconds": 3.672
+},
+{
+"set": "SONAR",
+"id": "SONAR_OpenAI_fable_1",
+"fake": 1,
+"system": "OpenAI",
+"variant": "original",
+"score": -1.835,
+"verdict": "unsure",
+"seconds": 3.168
+},
+{
+"set": "SONAR",
+"id": "SONAR_OpenAI_fable_16",
+"fake": 1,
+"system": "OpenAI",
+"variant": "original",
+"score": -3.883,
+"verdict": "fake",
+"seconds": 3.816
+},
+{
+"set": "SONAR",
+"id": "SONAR_OpenAI_echo_11",
+"fake": 1,
+"system": "OpenAI",
+"variant": "original",
+"score": -3.11,
+"verdict": "fake",
+"seconds": 4.944
+},
+{
+"set": "SONAR",
+"id": "SONAR_OpenAI_echo_10",
+"fake": 1,
+"system": "OpenAI",
+"variant": "original",
+"score": -4.055,
+"verdict": "fake",
+"seconds": 5.208
+},
+{
+"set": "SONAR",
+"id": "SONAR_OpenAI_echo_14",
+"fake": 1,
+"system": "OpenAI",
+"variant": "original",
+"score": -4.727,
+"verdict": "fake",
+"seconds": 4.968
+},
+{
+"set": "SONAR",
+"id": "SONAR_OpenAI_echo_16",
+"fake": 1,
+"system": "OpenAI",
+"variant": "original",
+"score": -1.119,
+"verdict": "unsure",
+"seconds": 5.232
+},
+{
+"set": "SONAR",
+"id": "SONAR_xTTS_7021_13",
+"fake": 1,
+"system": "xTTS",
+"variant": "original",
+"score": -8.379,
+"verdict": "fake",
+"seconds": 5.942
+},
+{
+"set": "SONAR",
+"id": "SONAR_xTTS_7021_10",
+"fake": 1,
+"system": "xTTS",
+"variant": "original",
+"score": -7.936,
+"verdict": "fake",
+"seconds": 5.291
+},
+{
+"set": "InTheWild",
+"id": "ITW_10613",
+"fake": 0,
+"system": null,
+"variant": "voice note (Opus 16 kbps)",
+"score": 2.083,
+"verdict": "real",
+"seconds": 2.482
+},
+{
+"set": "InTheWild",
+"id": "ITW_10617",
+"fake": 1,
+"system": null,
+"variant": "voice note (Opus 16 kbps)",
+"score": -3.797,
+"verdict": "fake",
+"seconds": 1.636
+},
+{
+"set": "InTheWild",
+"id": "ITW_10611",
+"fake": 0,
+"system": null,
+"variant": "voice note (Opus 16 kbps)",
+"score": 3.071,
+"verdict": "real",
+"seconds": 3.281
+},
+{
+"set": "InTheWild",
+"id": "ITW_10618",
+"fake": 0,
+"system": null,
+"variant": "voice note (Opus 16 kbps)",
+"score": -0.221,
+"verdict": "unsure",
+"seconds": 1.463
+},
+{
+"set": "InTheWild",
+"id": "ITW_26919",
+"fake": 0,
+"system": null,
+"variant": "voice note (Opus 16 kbps)",
+"score": 2.166,
+"verdict": "real",
+"seconds": 1.701
+},
+{
+"set": "InTheWild",
+"id": "ITW_26912",
+"fake": 0,
+"system": null,
+"variant": "voice note (Opus 16 kbps)",
+"score": 3.534,
+"verdict": "real",
+"seconds": 3.909
+},
+{
+"set": "InTheWild",
+"id": "ITW_26916",
+"fake": 0,
+"system": null,
+"variant": "voice note (Opus 16 kbps)",
+"score": 2.755,
+"verdict": "real",
+"seconds": 2.613
+},
+{
+"set": "InTheWild",
+"id": "ITW_26915",
+"fake": 0,
+"system": null,
+"variant": "voice note (Opus 16 kbps)",
+"score": 2.817,
+"verdict": "real",
+"seconds": 4.36
+},
+{
+"set": "InTheWild",
+"id": "ITW_1908",
+"fake": 1,
+"system": null,
+"variant": "voice note (Opus 16 kbps)",
+"score": -7.22,
+"verdict": "fake",
+"seconds": 6.175
+},
+{
+"set": "InTheWild",
+"id": "ITW_1903",
+"fake": 0,
+"system": null,
+"variant": "voice note (Opus 16 kbps)",
+"score": 2.336,
+"verdict": "real",
+"seconds": 17.946
+},
+{
+"set": "InTheWild",
+"id": "ITW_1900",
+"fake": 1,
+"system": null,
+"variant": "voice note (Opus 16 kbps)",
+"score": -6.738,
+"verdict": "fake",
+"seconds": 6.487
+},
+{
+"set": "InTheWild",
+"id": "ITW_1907",
+"fake": 0,
+"system": null,
+"variant": "voice note (Opus 16 kbps)",
+"score": 3.157,
+"verdict": "real",
+"seconds": 3.606
+},
+{
+"set": "InTheWild",
+"id": "ITW_14215",
+"fake": 0,
+"system": null,
+"variant": "voice note (Opus 16 kbps)",
+"score": 3.253,
+"verdict": "real",
+"seconds": 5.507
+},
+{
+"set": "InTheWild",
+"id": "ITW_14210",
+"fake": 0,
+"system": null,
+"variant": "voice note (Opus 16 kbps)",
+"score": 2.926,
+"verdict": "real",
+"seconds": 2.352
+},
+{
+"set": "InTheWild",
+"id": "ITW_14212",
+"fake": 0,
+"system": null,
+"variant": "voice note (Opus 16 kbps)",
+"score": 2.879,
+"verdict": "real",
+"seconds": 2.225
+},
+{
+"set": "InTheWild",
+"id": "ITW_14209",
+"fake": 0,
+"system": null,
+"variant": "voice note (Opus 16 kbps)",
+"score": 3.599,
+"verdict": "real",
+"seconds": 2.829
+},
+{
+"set": "InTheWild",
+"id": "ITW_18062",
+"fake": 0,
+"system": null,
+"variant": "voice note (Opus 16 kbps)",
+"score": 1.768,
+"verdict": "real",
+"seconds": 1.816
+},
+{
+"set": "InTheWild",
+"id": "ITW_18056",
+"fake": 0,
+"system": null,
+"variant": "voice note (Opus 16 kbps)",
+"score": 2.956,
+"verdict": "real",
+"seconds": 1.862
+},
+{
+"set": "InTheWild",
+"id": "ITW_18057",
+"fake": 0,
+"system": null,
+"variant": "voice note (Opus 16 kbps)",
+"score": 3.28,
+"verdict": "real",
+"seconds": 2.053
+},
+{
+"set": "InTheWild",
+"id": "ITW_18063",
+"fake": 0,
+"system": null,
+"variant": "voice note (Opus 16 kbps)",
+"score": 2.789,
+"verdict": "real",
+"seconds": 6.638
+},
+{
+"set": "InTheWild",
+"id": "ITW_20673",
+"fake": 0,
+"system": null,
+"variant": "voice note (Opus 16 kbps)",
+"verdict": "refused"
+},
+{
+"set": "InTheWild",
+"id": "ITW_20664",
+"fake": 0,
+"system": null,
+"variant": "voice note (Opus 16 kbps)",
+"score": 3.217,
+"verdict": "real",
+"seconds": 3.201
+},
+{
+"set": "InTheWild",
+"id": "ITW_20670",
+"fake": 0,
+"system": null,
+"variant": "voice note (Opus 16 kbps)",
+"score": 2.481,
+"verdict": "real",
+"seconds": 1.862
+},
+{
+"set": "InTheWild",
+"id": "ITW_7251",
+"fake": 1,
+"system": null,
+"variant": "voice note (Opus 16 kbps)",
+"score": -7.358,
+"verdict": "fake",
+"seconds": 7.739
+},
+{
+"set": "InTheWild",
+"id": "ITW_13736",
+"fake": 1,
+"system": null,
+"variant": "voice note (Opus 16 kbps)",
+"score": -6.537,
+"verdict": "fake",
+"seconds": 3.665
+},
+{
+"set": "InTheWild",
+"id": "ITW_13735",
+"fake": 1,
+"system": null,
+"variant": "voice note (Opus 16 kbps)",
+"score": -7.151,
+"verdict": "fake",
+"seconds": 6.24
+},
+{
+"set": "InTheWild",
+"id": "ITW_23335",
+"fake": 1,
+"system": null,
+"variant": "voice note (Opus 16 kbps)",
+"score": -7.435,
+"verdict": "fake",
+"seconds": 10.96
+},
+{
+"set": "InTheWild",
+"id": "ITW_22303",
+"fake": 1,
+"system": null,
+"variant": "voice note (Opus 16 kbps)",
+"score": -8.17,
+"verdict": "fake",
+"seconds": 4.56
+},
+{
+"set": "InTheWild",
+"id": "ITW_22301",
+"fake": 1,
+"system": null,
+"variant": "voice note (Opus 16 kbps)",
+"score": -5.406,
+"verdict": "fake",
+"seconds": 1.397
+},
+{
+"set": "InTheWild",
+"id": "ITW_19194",
+"fake": 1,
+"system": null,
+"variant": "voice note (Opus 16 kbps)",
+"score": -7.326,
+"verdict": "fake",
+"seconds": 9.881
+},
+{
+"set": "InTheWild",
+"id": "ITW_19192",
+"fake": 1,
+"system": null,
+"variant": "voice note (Opus 16 kbps)",
+"score": -6.8,
+"verdict": "fake",
+"seconds": 1.876
+},
+{
+"set": "InTheWild",
+"id": "ITW_19191",
+"fake": 1,
+"system": null,
+"variant": "voice note (Opus 16 kbps)",
+"score": -7.339,
+"verdict": "fake",
+"seconds": 18.02
+},
+{
+"set": "InTheWild",
+"id": "ITW_19188",
+"fake": 1,
+"system": null,
+"variant": "voice note (Opus 16 kbps)",
+"score": -8.029,
+"verdict": "fake",
+"seconds": 1.874
+},
+{
+"set": "InTheWild",
+"id": "ITW_26031",
+"fake": 1,
+"system": null,
+"variant": "voice note (Opus 16 kbps)",
+"score": -6.227,
+"verdict": "fake",
+"seconds": 1.855
+},
+{
+"set": "InTheWild",
+"id": "ITW_26034",
+"fake": 1,
+"system": null,
+"variant": "voice note (Opus 16 kbps)",
+"score": -6.808,
+"verdict": "fake",
+"seconds": 7.856
+},
+{
+"set": "InTheWild",
+"id": "ITW_9846",
+"fake": 1,
+"system": null,
+"variant": "voice note (Opus 16 kbps)",
+"score": -7.234,
+"verdict": "fake",
+"seconds": 1.676
+},
+{
+"set": "InTheWild",
+"id": "ITW_9843",
+"fake": 1,
+"system": null,
+"variant": "voice note (Opus 16 kbps)",
+"score": -5.894,
+"verdict": "fake",
+"seconds": 2.135
+},
+{
+"set": "InTheWild",
+"id": "ITW_14708",
+"fake": 1,
+"system": null,
+"variant": "voice note (Opus 16 kbps)",
+"score": -7.487,
+"verdict": "fake",
+"seconds": 15.522
+},
+{
+"set": "InTheWild",
+"id": "ITW_14715",
+"fake": 1,
+"system": null,
+"variant": "voice note (Opus 16 kbps)",
+"score": -6.969,
+"verdict": "fake",
+"seconds": 5.371
+},
+{
+"set": "InTheWild",
+"id": "ITW_14716",
+"fake": 1,
+"system": null,
+"variant": "voice note (Opus 16 kbps)",
+"score": -7.417,
+"verdict": "fake",
+"seconds": 4.406
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_2300_131720_000024_000004",
+"fake": 0,
+"system": "real_samples",
+"variant": "voice note (Opus 16 kbps)",
+"score": 2.701,
+"verdict": "real",
+"seconds": 9.32
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_2300_131720_000025_000006",
+"fake": 0,
+"system": "real_samples",
+"variant": "voice note (Opus 16 kbps)",
+"score": 2.662,
+"verdict": "real",
+"seconds": 8.13
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_2300_131720_000026_000001",
+"fake": 0,
+"system": "real_samples",
+"variant": "voice note (Opus 16 kbps)",
+"score": 3.013,
+"verdict": "real",
+"seconds": 9.85
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_2300_131720_000025_000002",
+"fake": 0,
+"system": "real_samples",
+"variant": "voice note (Opus 16 kbps)",
+"score": 2.072,
+"verdict": "real",
+"seconds": 3.96
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_2300_131720_000030_000000",
+"fake": 0,
+"system": "real_samples",
+"variant": "voice note (Opus 16 kbps)",
+"score": 1.928,
+"verdict": "real",
+"seconds": 11.77
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_2300_131720_000030_000001",
+"fake": 0,
+"system": "real_samples",
+"variant": "voice note (Opus 16 kbps)",
+"score": 2.871,
+"verdict": "real",
+"seconds": 6.65
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_2300_131720_000032_000004",
+"fake": 0,
+"system": "real_samples",
+"variant": "voice note (Opus 16 kbps)",
+"score": 2.432,
+"verdict": "real",
+"seconds": 10.02
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_2300_131720_000030_000003",
+"fake": 0,
+"system": "real_samples",
+"variant": "voice note (Opus 16 kbps)",
+"score": 2.336,
+"verdict": "real",
+"seconds": 5.28
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_7127_75946_000016_000000",
+"fake": 0,
+"system": "real_samples",
+"variant": "voice note (Opus 16 kbps)",
+"score": 1.707,
+"verdict": "real",
+"seconds": 6.58
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_7127_75946_000023_000002",
+"fake": 0,
+"system": "real_samples",
+"variant": "voice note (Opus 16 kbps)",
+"score": 2.088,
+"verdict": "real",
+"seconds": 14.06
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_7127_75946_000024_000001",
+"fake": 0,
+"system": "real_samples",
+"variant": "voice note (Opus 16 kbps)",
+"score": 1.926,
+"verdict": "real",
+"seconds": 7.63
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_7021_85628_000007_000000",
+"fake": 0,
+"system": "real_samples",
+"variant": "voice note (Opus 16 kbps)",
+"score": 3.402,
+"verdict": "real",
+"seconds": 11.01
+},
+{
+"set": "SONAR",
+"id": "SONAR_xTTS_1995_48",
+"fake": 1,
+"system": "xTTS",
+"variant": "voice note (Opus 16 kbps)",
+"score": -6.996,
+"verdict": "fake",
+"seconds": 7.19
+},
+{
+"set": "SONAR",
+"id": "SONAR_xTTS_1995_6",
+"fake": 1,
+"system": "xTTS",
+"variant": "voice note (Opus 16 kbps)",
+"score": -7.205,
+"verdict": "fake",
+"seconds": 6.593
+},
+{
+"set": "SONAR",
+"id": "SONAR_xTTS_1995_9",
+"fake": 1,
+"system": "xTTS",
+"variant": "voice note (Opus 16 kbps)",
+"score": -7.019,
+"verdict": "fake",
+"seconds": 6.252
+},
+{
+"set": "SONAR",
+"id": "SONAR_xTTS_1995_7",
+"fake": 1,
+"system": "xTTS",
+"variant": "voice note (Opus 16 kbps)",
+"score": -7.018,
+"verdict": "fake",
+"seconds": 5.75
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_5639_40744_000009_000001",
+"fake": 0,
+"system": "real_samples",
+"variant": "voice note (Opus 16 kbps)",
+"score": 1.786,
+"verdict": "real",
+"seconds": 11.26
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_5639_40744_000008_000002",
+"fake": 0,
+"system": "real_samples",
+"variant": "voice note (Opus 16 kbps)",
+"score": 1.563,
+"verdict": "real",
+"seconds": 8.96
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_5639_40744_000010_000005",
+"fake": 0,
+"system": "real_samples",
+"variant": "voice note (Opus 16 kbps)",
+"score": 1.638,
+"verdict": "real",
+"seconds": 4.16
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_5639_40744_000011_000001",
+"fake": 0,
+"system": "real_samples",
+"variant": "voice note (Opus 16 kbps)",
+"score": 1.966,
+"verdict": "real",
+"seconds": 11.18
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_4077_13751_000015_000001",
+"fake": 0,
+"system": "real_samples",
+"variant": "voice note (Opus 16 kbps)",
+"score": 2.568,
+"verdict": "real",
+"seconds": 4.94
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_4077_13751_000010_000000",
+"fake": 0,
+"system": "real_samples",
+"variant": "voice note (Opus 16 kbps)",
+"score": 3.156,
+"verdict": "real",
+"seconds": 11.19
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_4077_13751_000014_000008",
+"fake": 0,
+"system": "real_samples",
+"variant": "voice note (Opus 16 kbps)",
+"score": 2.161,
+"verdict": "real",
+"seconds": 12.42
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_4077_13751_000011_000000",
+"fake": 0,
+"system": "real_samples",
+"variant": "voice note (Opus 16 kbps)",
+"score": 2.186,
+"verdict": "real",
+"seconds": 17.26
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_1580_141083_000006_000000",
+"fake": 0,
+"system": "real_samples",
+"variant": "voice note (Opus 16 kbps)",
+"score": 1.688,
+"verdict": "real",
+"seconds": 5.42
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_1580_141083_000008_000004",
+"fake": 0,
+"system": "real_samples",
+"variant": "voice note (Opus 16 kbps)",
+"score": 2.702,
+"verdict": "real",
+"seconds": 5.06
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_1580_141083_000008_000001",
+"fake": 0,
+"system": "real_samples",
+"variant": "voice note (Opus 16 kbps)",
+"score": 2.813,
+"verdict": "real",
+"seconds": 3.55
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_1580_141083_000006_000001",
+"fake": 0,
+"system": "real_samples",
+"variant": "voice note (Opus 16 kbps)",
+"score": 1.277,
+"verdict": "real",
+"seconds": 5.85
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_4507_16021_000020_000000",
+"fake": 0,
+"system": "real_samples",
+"variant": "voice note (Opus 16 kbps)",
+"score": 2.077,
+"verdict": "real",
+"seconds": 10.79
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_4507_16021_000022_000001",
+"fake": 0,
+"system": "real_samples",
+"variant": "voice note (Opus 16 kbps)",
+"score": 0.462,
+"verdict": "unsure",
+"seconds": 3.16
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_4507_16021_000017_000000",
+"fake": 0,
+"system": "real_samples",
+"variant": "voice note (Opus 16 kbps)",
+"score": 3.14,
+"verdict": "real",
+"seconds": 3.47
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_4507_16021_000022_000004",
+"fake": 0,
+"system": "real_samples",
+"variant": "voice note (Opus 16 kbps)",
+"score": 3.489,
+"verdict": "real",
+"seconds": 10.39
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_8463_287645_000022_000004",
+"fake": 0,
+"system": "real_samples",
+"variant": "voice note (Opus 16 kbps)",
+"score": 0.703,
+"verdict": "real",
+"seconds": 3.94
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_8463_287645_000022_000001",
+"fake": 0,
+"system": "real_samples",
+"variant": "voice note (Opus 16 kbps)",
+"score": 3.187,
+"verdict": "real",
+"seconds": 5.58
+},
+{
+"set": "SONAR",
+"id": "SONAR_OpenAI_onyx_75",
+"fake": 1,
+"system": "OpenAI",
+"variant": "voice note (Opus 16 kbps)",
+"score": -4.015,
+"verdict": "fake",
+"seconds": 3.024
+},
+{
+"set": "SONAR",
+"id": "SONAR_OpenAI_onyx_76",
+"fake": 1,
+"system": "OpenAI",
+"variant": "voice note (Opus 16 kbps)",
+"score": -3.981,
+"verdict": "fake",
+"seconds": 3.432
+},
+{
+"set": "SONAR",
+"id": "SONAR_OpenAI_onyx_80",
+"fake": 1,
+"system": "OpenAI",
+"variant": "voice note (Opus 16 kbps)",
+"score": -3.562,
+"verdict": "fake",
+"seconds": 4.32
+},
+{
+"set": "SONAR",
+"id": "SONAR_OpenAI_onyx_73",
+"fake": 1,
+"system": "OpenAI",
+"variant": "voice note (Opus 16 kbps)",
+"score": -1.959,
+"verdict": "unsure",
+"seconds": 3.12
+},
+{
+"set": "SONAR",
+"id": "SONAR_AudioGen_25",
+"fake": 1,
+"system": "AudioGen",
+"variant": "voice note (Opus 16 kbps)",
+"score": -2.378,
+"verdict": "unsure",
+"seconds": 5.0
+},
+{
+"set": "SONAR",
+"id": "SONAR_AudioGen_29",
+"fake": 1,
+"system": "AudioGen",
+"variant": "voice note (Opus 16 kbps)",
+"score": -4.273,
+"verdict": "fake",
+"seconds": 5.0
+},
+{
+"set": "SONAR",
+"id": "SONAR_AudioGen_28",
+"fake": 1,
+"system": "AudioGen",
+"variant": "voice note (Opus 16 kbps)",
+"score": -1.204,
+"verdict": "unsure",
+"seconds": 5.0
+},
+{
+"set": "SONAR",
+"id": "SONAR_AudioGen_27",
+"fake": 1,
+"system": "AudioGen",
+"variant": "voice note (Opus 16 kbps)",
+"score": -5.162,
+"verdict": "fake",
+"seconds": 5.0
+},
+{
+"set": "SONAR",
+"id": "SONAR_xTTS_3526_49",
+"fake": 1,
+"system": "xTTS",
+"variant": "voice note (Opus 16 kbps)",
+"score": -5.149,
+"verdict": "fake",
+"seconds": 5.473
+},
+{
+"set": "SONAR",
+"id": "SONAR_xTTS_3526_47",
+"fake": 1,
+"system": "xTTS",
+"variant": "voice note (Opus 16 kbps)",
+"score": -5.911,
+"verdict": "fake",
+"seconds": 6.262
+},
+{
+"set": "SONAR",
+"id": "SONAR_xTTS_3526_5",
+"fake": 1,
+"system": "xTTS",
+"variant": "voice note (Opus 16 kbps)",
+"score": -6.655,
+"verdict": "fake",
+"seconds": 5.75
+},
+{
+"set": "SONAR",
+"id": "SONAR_xTTS_3526_44",
+"fake": 1,
+"system": "xTTS",
+"variant": "voice note (Opus 16 kbps)",
+"score": -6.497,
+"verdict": "fake",
+"seconds": 6.081
+},
+{
+"set": "SONAR",
+"id": "SONAR_OpenAI_shimmer_37",
+"fake": 1,
+"system": "OpenAI",
+"variant": "voice note (Opus 16 kbps)",
+"score": -3.246,
+"verdict": "fake",
+"seconds": 3.528
+},
+{
+"set": "SONAR",
+"id": "SONAR_OpenAI_shimmer_39",
+"fake": 1,
+"system": "OpenAI",
+"variant": "voice note (Opus 16 kbps)",
+"score": -2.327,
+"verdict": "unsure",
+"seconds": 3.672
+},
+{
+"set": "SONAR",
+"id": "SONAR_OpenAI_shimmer_42",
+"fake": 1,
+"system": "OpenAI",
+"variant": "voice note (Opus 16 kbps)",
+"score": -2.306,
+"verdict": "unsure",
+"seconds": 3.984
+},
+{
+"set": "SONAR",
+"id": "SONAR_OpenAI_shimmer_44",
+"fake": 1,
+"system": "OpenAI",
+"variant": "voice note (Opus 16 kbps)",
+"score": -0.364,
+"verdict": "unsure",
+"seconds": 3.192
+},
+{
+"set": "SONAR",
+"id": "SONAR_OpenAI_fable_13",
+"fake": 1,
+"system": "OpenAI",
+"variant": "voice note (Opus 16 kbps)",
+"score": -0.665,
+"verdict": "unsure",
+"seconds": 3.936
+},
+{
+"set": "SONAR",
+"id": "SONAR_OpenAI_fable_0",
+"fake": 1,
+"system": "OpenAI",
+"variant": "voice note (Opus 16 kbps)",
+"score": -3.908,
+"verdict": "fake",
+"seconds": 3.672
+},
+{
+"set": "SONAR",
+"id": "SONAR_OpenAI_fable_1",
+"fake": 1,
+"system": "OpenAI",
+"variant": "voice note (Opus 16 kbps)",
+"score": -1.756,
+"verdict": "unsure",
+"seconds": 3.168
+},
+{
+"set": "SONAR",
+"id": "SONAR_OpenAI_fable_16",
+"fake": 1,
+"system": "OpenAI",
+"variant": "voice note (Opus 16 kbps)",
+"score": -3.326,
+"verdict": "fake",
+"seconds": 3.816
+},
+{
+"set": "SONAR",
+"id": "SONAR_OpenAI_echo_11",
+"fake": 1,
+"system": "OpenAI",
+"variant": "voice note (Opus 16 kbps)",
+"score": -1.602,
+"verdict": "unsure",
+"seconds": 4.944
+},
+{
+"set": "SONAR",
+"id": "SONAR_OpenAI_echo_10",
+"fake": 1,
+"system": "OpenAI",
+"variant": "voice note (Opus 16 kbps)",
+"score": -2.095,
+"verdict": "unsure",
+"seconds": 5.208
+},
+{
+"set": "SONAR",
+"id": "SONAR_OpenAI_echo_14",
+"fake": 1,
+"system": "OpenAI",
+"variant": "voice note (Opus 16 kbps)",
+"score": -3.564,
+"verdict": "fake",
+"seconds": 4.968
+},
+{
+"set": "SONAR",
+"id": "SONAR_OpenAI_echo_16",
+"fake": 1,
+"system": "OpenAI",
+"variant": "voice note (Opus 16 kbps)",
+"score": -1.83,
+"verdict": "unsure",
+"seconds": 5.232
+},
+{
+"set": "SONAR",
+"id": "SONAR_xTTS_7021_13",
+"fake": 1,
+"system": "xTTS",
+"variant": "voice note (Opus 16 kbps)",
+"score": -7.857,
+"verdict": "fake",
+"seconds": 5.942
+},
+{
+"set": "SONAR",
+"id": "SONAR_xTTS_7021_10",
+"fake": 1,
+"system": "xTTS",
+"variant": "voice note (Opus 16 kbps)",
+"score": -6.9,
+"verdict": "fake",
+"seconds": 5.291
+},
+{
+"set": "InTheWild",
+"id": "ITW_10613",
+"fake": 0,
+"system": null,
+"variant": "phone call (AMR 12.2 kbps)",
+"score": 2.081,
+"verdict": "real",
+"seconds": 2.5
+},
+{
+"set": "InTheWild",
+"id": "ITW_10617",
+"fake": 1,
+"system": null,
+"variant": "phone call (AMR 12.2 kbps)",
+"score": -1.625,
+"verdict": "unsure",
+"seconds": 1.66
+},
+{
+"set": "InTheWild",
+"id": "ITW_10611",
+"fake": 0,
+"system": null,
+"variant": "phone call (AMR 12.2 kbps)",
+"score": 3.094,
+"verdict": "real",
+"seconds": 3.3
+},
+{
+"set": "InTheWild",
+"id": "ITW_10618",
+"fake": 0,
+"system": null,
+"variant": "phone call (AMR 12.2 kbps)",
+"score": 1.255,
+"verdict": "real",
+"seconds": 1.48
+},
+{
+"set": "InTheWild",
+"id": "ITW_26919",
+"fake": 0,
+"system": null,
+"variant": "phone call (AMR 12.2 kbps)",
+"score": 1.528,
+"verdict": "real",
+"seconds": 1.72
+},
+{
+"set": "InTheWild",
+"id": "ITW_26912",
+"fake": 0,
+"system": null,
+"variant": "phone call (AMR 12.2 kbps)",
+"score": 3.046,
+"verdict": "real",
+"seconds": 3.92
+},
+{
+"set": "InTheWild",
+"id": "ITW_26916",
+"fake": 0,
+"system": null,
+"variant": "phone call (AMR 12.2 kbps)",
+"score": 2.05,
+"verdict": "real",
+"seconds": 2.62
+},
+{
+"set": "InTheWild",
+"id": "ITW_26915",
+"fake": 0,
+"system": null,
+"variant": "phone call (AMR 12.2 kbps)",
+"score": 2.494,
+"verdict": "real",
+"seconds": 4.38
+},
+{
+"set": "InTheWild",
+"id": "ITW_1908",
+"fake": 1,
+"system": null,
+"variant": "phone call (AMR 12.2 kbps)",
+"score": -7.371,
+"verdict": "fake",
+"seconds": 6.2
+},
+{
+"set": "InTheWild",
+"id": "ITW_1903",
+"fake": 0,
+"system": null,
+"variant": "phone call (AMR 12.2 kbps)",
+"score": 1.593,
+"verdict": "real",
+"seconds": 17.96
+},
+{
+"set": "InTheWild",
+"id": "ITW_1900",
+"fake": 1,
+"system": null,
+"variant": "phone call (AMR 12.2 kbps)",
+"score": -6.561,
+"verdict": "fake",
+"seconds": 6.5
+},
+{
+"set": "InTheWild",
+"id": "ITW_1907",
+"fake": 0,
+"system": null,
+"variant": "phone call (AMR 12.2 kbps)",
+"score": 2.368,
+"verdict": "real",
+"seconds": 3.62
+},
+{
+"set": "InTheWild",
+"id": "ITW_14215",
+"fake": 0,
+"system": null,
+"variant": "phone call (AMR 12.2 kbps)",
+"score": 2.618,
+"verdict": "real",
+"seconds": 5.52
+},
+{
+"set": "InTheWild",
+"id": "ITW_14210",
+"fake": 0,
+"system": null,
+"variant": "phone call (AMR 12.2 kbps)",
+"score": 2.011,
+"verdict": "real",
+"seconds": 2.36
+},
+{
+"set": "InTheWild",
+"id": "ITW_14212",
+"fake": 0,
+"system": null,
+"variant": "phone call (AMR 12.2 kbps)",
+"score": 2.099,
+"verdict": "real",
+"seconds": 2.24
+},
+{
+"set": "InTheWild",
+"id": "ITW_14209",
+"fake": 0,
+"system": null,
+"variant": "phone call (AMR 12.2 kbps)",
+"score": 2.519,
+"verdict": "real",
+"seconds": 2.84
+},
+{
+"set": "InTheWild",
+"id": "ITW_18062",
+"fake": 0,
+"system": null,
+"variant": "phone call (AMR 12.2 kbps)",
+"score": 2.483,
+"verdict": "real",
+"seconds": 1.84
+},
+{
+"set": "InTheWild",
+"id": "ITW_18056",
+"fake": 0,
+"system": null,
+"variant": "phone call (AMR 12.2 kbps)",
+"score": 1.411,
+"verdict": "real",
+"seconds": 1.88
+},
+{
+"set": "InTheWild",
+"id": "ITW_18057",
+"fake": 0,
+"system": null,
+"variant": "phone call (AMR 12.2 kbps)",
+"score": 2.216,
+"verdict": "real",
+"seconds": 2.06
+},
+{
+"set": "InTheWild",
+"id": "ITW_18063",
+"fake": 0,
+"system": null,
+"variant": "phone call (AMR 12.2 kbps)",
+"score": 2.234,
+"verdict": "real",
+"seconds": 6.66
+},
+{
+"set": "InTheWild",
+"id": "ITW_20673",
+"fake": 0,
+"system": null,
+"variant": "phone call (AMR 12.2 kbps)",
+"verdict": "refused"
+},
+{
+"set": "InTheWild",
+"id": "ITW_20664",
+"fake": 0,
+"system": null,
+"variant": "phone call (AMR 12.2 kbps)",
+"score": 2.696,
+"verdict": "real",
+"seconds": 3.22
+},
+{
+"set": "InTheWild",
+"id": "ITW_20670",
+"fake": 0,
+"system": null,
+"variant": "phone call (AMR 12.2 kbps)",
+"score": 1.329,
+"verdict": "real",
+"seconds": 1.88
+},
+{
+"set": "InTheWild",
+"id": "ITW_7251",
+"fake": 1,
+"system": null,
+"variant": "phone call (AMR 12.2 kbps)",
+"score": -6.616,
+"verdict": "fake",
+"seconds": 7.76
+},
+{
+"set": "InTheWild",
+"id": "ITW_13736",
+"fake": 1,
+"system": null,
+"variant": "phone call (AMR 12.2 kbps)",
+"score": -7.887,
+"verdict": "fake",
+"seconds": 3.68
+},
+{
+"set": "InTheWild",
+"id": "ITW_13735",
+"fake": 1,
+"system": null,
+"variant": "phone call (AMR 12.2 kbps)",
+"score": -7.646,
+"verdict": "fake",
+"seconds": 6.26
+},
+{
+"set": "InTheWild",
+"id": "ITW_23335",
+"fake": 1,
+"system": null,
+"variant": "phone call (AMR 12.2 kbps)",
+"score": -7.592,
+"verdict": "fake",
+"seconds": 10.98
+},
+{
+"set": "InTheWild",
+"id": "ITW_22303",
+"fake": 1,
+"system": null,
+"variant": "phone call (AMR 12.2 kbps)",
+"score": -8.027,
+"verdict": "fake",
+"seconds": 4.58
+},
+{
+"set": "InTheWild",
+"id": "ITW_22301",
+"fake": 1,
+"system": null,
+"variant": "phone call (AMR 12.2 kbps)",
+"score": -2.466,
+"verdict": "unsure",
+"seconds": 1.42
+},
+{
+"set": "InTheWild",
+"id": "ITW_19194",
+"fake": 1,
+"system": null,
+"variant": "phone call (AMR 12.2 kbps)",
+"score": -6.853,
+"verdict": "fake",
+"seconds": 9.9
+},
+{
+"set": "InTheWild",
+"id": "ITW_19192",
+"fake": 1,
+"system": null,
+"variant": "phone call (AMR 12.2 kbps)",
+"score": -6.269,
+"verdict": "fake",
+"seconds": 1.9
+},
+{
+"set": "InTheWild",
+"id": "ITW_19191",
+"fake": 1,
+"system": null,
+"variant": "phone call (AMR 12.2 kbps)",
+"score": -7.111,
+"verdict": "fake",
+"seconds": 18.04
+},
+{
+"set": "InTheWild",
+"id": "ITW_19188",
+"fake": 1,
+"system": null,
+"variant": "phone call (AMR 12.2 kbps)",
+"score": -6.704,
+"verdict": "fake",
+"seconds": 1.9
+},
+{
+"set": "InTheWild",
+"id": "ITW_26031",
+"fake": 1,
+"system": null,
+"variant": "phone call (AMR 12.2 kbps)",
+"score": -5.015,
+"verdict": "fake",
+"seconds": 1.88
+},
+{
+"set": "InTheWild",
+"id": "ITW_26034",
+"fake": 1,
+"system": null,
+"variant": "phone call (AMR 12.2 kbps)",
+"score": -7.1,
+"verdict": "fake",
+"seconds": 7.88
+},
+{
+"set": "InTheWild",
+"id": "ITW_9846",
+"fake": 1,
+"system": null,
+"variant": "phone call (AMR 12.2 kbps)",
+"score": -6.609,
+"verdict": "fake",
+"seconds": 1.7
+},
+{
+"set": "InTheWild",
+"id": "ITW_9843",
+"fake": 1,
+"system": null,
+"variant": "phone call (AMR 12.2 kbps)",
+"score": -3.594,
+"verdict": "fake",
+"seconds": 2.16
+},
+{
+"set": "InTheWild",
+"id": "ITW_14708",
+"fake": 1,
+"system": null,
+"variant": "phone call (AMR 12.2 kbps)",
+"score": -7.076,
+"verdict": "fake",
+"seconds": 15.54
+},
+{
+"set": "InTheWild",
+"id": "ITW_14715",
+"fake": 1,
+"system": null,
+"variant": "phone call (AMR 12.2 kbps)",
+"score": -6.604,
+"verdict": "fake",
+"seconds": 5.38
+},
+{
+"set": "InTheWild",
+"id": "ITW_14716",
+"fake": 1,
+"system": null,
+"variant": "phone call (AMR 12.2 kbps)",
+"score": -7.602,
+"verdict": "fake",
+"seconds": 4.42
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_2300_131720_000024_000004",
+"fake": 0,
+"system": "real_samples",
+"variant": "phone call (AMR 12.2 kbps)",
+"score": 1.391,
+"verdict": "real",
+"seconds": 9.34
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_2300_131720_000025_000006",
+"fake": 0,
+"system": "real_samples",
+"variant": "phone call (AMR 12.2 kbps)",
+"score": 1.081,
+"verdict": "real",
+"seconds": 8.14
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_2300_131720_000026_000001",
+"fake": 0,
+"system": "real_samples",
+"variant": "phone call (AMR 12.2 kbps)",
+"score": 1.339,
+"verdict": "real",
+"seconds": 9.86
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_2300_131720_000025_000002",
+"fake": 0,
+"system": "real_samples",
+"variant": "phone call (AMR 12.2 kbps)",
+"score": 1.257,
+"verdict": "real",
+"seconds": 3.98
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_2300_131720_000030_000000",
+"fake": 0,
+"system": "real_samples",
+"variant": "phone call (AMR 12.2 kbps)",
+"score": 1.664,
+"verdict": "real",
+"seconds": 11.78
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_2300_131720_000030_000001",
+"fake": 0,
+"system": "real_samples",
+"variant": "phone call (AMR 12.2 kbps)",
+"score": 1.578,
+"verdict": "real",
+"seconds": 6.66
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_2300_131720_000032_000004",
+"fake": 0,
+"system": "real_samples",
+"variant": "phone call (AMR 12.2 kbps)",
+"score": 1.584,
+"verdict": "real",
+"seconds": 10.04
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_2300_131720_000030_000003",
+"fake": 0,
+"system": "real_samples",
+"variant": "phone call (AMR 12.2 kbps)",
+"score": 1.304,
+"verdict": "real",
+"seconds": 5.3
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_7127_75946_000016_000000",
+"fake": 0,
+"system": "real_samples",
+"variant": "phone call (AMR 12.2 kbps)",
+"score": 0.634,
+"verdict": "real",
+"seconds": 6.6
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_7127_75946_000023_000002",
+"fake": 0,
+"system": "real_samples",
+"variant": "phone call (AMR 12.2 kbps)",
+"score": 0.627,
+"verdict": "real",
+"seconds": 14.08
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_7127_75946_000024_000001",
+"fake": 0,
+"system": "real_samples",
+"variant": "phone call (AMR 12.2 kbps)",
+"score": 1.077,
+"verdict": "real",
+"seconds": 7.64
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_7021_85628_000007_000000",
+"fake": 0,
+"system": "real_samples",
+"variant": "phone call (AMR 12.2 kbps)",
+"score": 1.611,
+"verdict": "real",
+"seconds": 11.02
+},
+{
+"set": "SONAR",
+"id": "SONAR_xTTS_1995_48",
+"fake": 1,
+"system": "xTTS",
+"variant": "phone call (AMR 12.2 kbps)",
+"score": -7.511,
+"verdict": "fake",
+"seconds": 7.2
+},
+{
+"set": "SONAR",
+"id": "SONAR_xTTS_1995_6",
+"fake": 1,
+"system": "xTTS",
+"variant": "phone call (AMR 12.2 kbps)",
+"score": -7.561,
+"verdict": "fake",
+"seconds": 6.6
+},
+{
+"set": "SONAR",
+"id": "SONAR_xTTS_1995_9",
+"fake": 1,
+"system": "xTTS",
+"variant": "phone call (AMR 12.2 kbps)",
+"score": -7.132,
+"verdict": "fake",
+"seconds": 6.26
+},
+{
+"set": "SONAR",
+"id": "SONAR_xTTS_1995_7",
+"fake": 1,
+"system": "xTTS",
+"variant": "phone call (AMR 12.2 kbps)",
+"score": -7.608,
+"verdict": "fake",
+"seconds": 5.76
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_5639_40744_000009_000001",
+"fake": 0,
+"system": "real_samples",
+"variant": "phone call (AMR 12.2 kbps)",
+"score": 0.525,
+"verdict": "real",
+"seconds": 11.28
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_5639_40744_000008_000002",
+"fake": 0,
+"system": "real_samples",
+"variant": "phone call (AMR 12.2 kbps)",
+"score": -0.385,
+"verdict": "unsure",
+"seconds": 8.98
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_5639_40744_000010_000005",
+"fake": 0,
+"system": "real_samples",
+"variant": "phone call (AMR 12.2 kbps)",
+"score": 0.683,
+"verdict": "real",
+"seconds": 4.18
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_5639_40744_000011_000001",
+"fake": 0,
+"system": "real_samples",
+"variant": "phone call (AMR 12.2 kbps)",
+"score": 0.538,
+"verdict": "real",
+"seconds": 11.2
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_4077_13751_000015_000001",
+"fake": 0,
+"system": "real_samples",
+"variant": "phone call (AMR 12.2 kbps)",
+"score": 1.144,
+"verdict": "real",
+"seconds": 4.96
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_4077_13751_000010_000000",
+"fake": 0,
+"system": "real_samples",
+"variant": "phone call (AMR 12.2 kbps)",
+"score": 1.175,
+"verdict": "real",
+"seconds": 11.2
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_4077_13751_000014_000008",
+"fake": 0,
+"system": "real_samples",
+"variant": "phone call (AMR 12.2 kbps)",
+"score": 0.761,
+"verdict": "real",
+"seconds": 12.44
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_4077_13751_000011_000000",
+"fake": 0,
+"system": "real_samples",
+"variant": "phone call (AMR 12.2 kbps)",
+"score": 0.874,
+"verdict": "real",
+"seconds": 17.28
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_1580_141083_000006_000000",
+"fake": 0,
+"system": "real_samples",
+"variant": "phone call (AMR 12.2 kbps)",
+"score": 0.217,
+"verdict": "unsure",
+"seconds": 5.44
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_1580_141083_000008_000004",
+"fake": 0,
+"system": "real_samples",
+"variant": "phone call (AMR 12.2 kbps)",
+"score": 0.763,
+"verdict": "real",
+"seconds": 5.08
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_1580_141083_000008_000001",
+"fake": 0,
+"system": "real_samples",
+"variant": "phone call (AMR 12.2 kbps)",
+"score": 0.657,
+"verdict": "real",
+"seconds": 3.56
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_1580_141083_000006_000001",
+"fake": 0,
+"system": "real_samples",
+"variant": "phone call (AMR 12.2 kbps)",
+"score": 0.405,
+"verdict": "unsure",
+"seconds": 5.86
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_4507_16021_000020_000000",
+"fake": 0,
+"system": "real_samples",
+"variant": "phone call (AMR 12.2 kbps)",
+"score": 1.552,
+"verdict": "real",
+"seconds": 10.8
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_4507_16021_000022_000001",
+"fake": 0,
+"system": "real_samples",
+"variant": "phone call (AMR 12.2 kbps)",
+"score": 1.685,
+"verdict": "real",
+"seconds": 3.18
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_4507_16021_000017_000000",
+"fake": 0,
+"system": "real_samples",
+"variant": "phone call (AMR 12.2 kbps)",
+"score": 1.026,
+"verdict": "real",
+"seconds": 3.48
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_4507_16021_000022_000004",
+"fake": 0,
+"system": "real_samples",
+"variant": "phone call (AMR 12.2 kbps)",
+"score": 1.384,
+"verdict": "real",
+"seconds": 10.4
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_8463_287645_000022_000004",
+"fake": 0,
+"system": "real_samples",
+"variant": "phone call (AMR 12.2 kbps)",
+"score": 1.119,
+"verdict": "real",
+"seconds": 3.96
+},
+{
+"set": "SONAR",
+"id": "SONAR_real_samples_8463_287645_000022_000001",
+"fake": 0,
+"system": "real_samples",
+"variant": "phone call (AMR 12.2 kbps)",
+"score": 2.51,
+"verdict": "real",
+"seconds": 5.6
+},
+{
+"set": "SONAR",
+"id": "SONAR_OpenAI_onyx_75",
+"fake": 1,
+"system": "OpenAI",
+"variant": "phone call (AMR 12.2 kbps)",
+"score": -3.506,
+"verdict": "fake",
+"seconds": 3.04
+},
+{
+"set": "SONAR",
+"id": "SONAR_OpenAI_onyx_76",
+"fake": 1,
+"system": "OpenAI",
+"variant": "phone call (AMR 12.2 kbps)",
+"score": -4.891,
+"verdict": "fake",
+"seconds": 3.44
+},
+{
+"set": "SONAR",
+"id": "SONAR_OpenAI_onyx_80",
+"fake": 1,
+"system": "OpenAI",
+"variant": "phone call (AMR 12.2 kbps)",
+"score": -2.963,
+"verdict": "fake",
+"seconds": 4.34
+},
+{
+"set": "SONAR",
+"id": "SONAR_OpenAI_onyx_73",
+"fake": 1,
+"system": "OpenAI",
+"variant": "phone call (AMR 12.2 kbps)",
+"score": -3.309,
+"verdict": "fake",
+"seconds": 3.14
+},
+{
+"set": "SONAR",
+"id": "SONAR_AudioGen_25",
+"fake": 1,
+"system": "AudioGen",
+"variant": "phone call (AMR 12.2 kbps)",
+"score": -1.561,
+"verdict": "unsure",
+"seconds": 5.02
+},
+{
+"set": "SONAR",
+"id": "SONAR_AudioGen_29",
+"fake": 1,
+"system": "AudioGen",
+"variant": "phone call (AMR 12.2 kbps)",
+"score": -4.467,
+"verdict": "fake",
+"seconds": 5.02
+},
+{
+"set": "SONAR",
+"id": "SONAR_AudioGen_28",
+"fake": 1,
+"system": "AudioGen",
+"variant": "phone call (AMR 12.2 kbps)",
+"score": 0.004,
+"verdict": "unsure",
+"seconds": 5.02
+},
+{
+"set": "SONAR",
+"id": "SONAR_AudioGen_27",
+"fake": 1,
+"system": "AudioGen",
+"variant": "phone call (AMR 12.2 kbps)",
+"score": -3.125,
+"verdict": "fake",
+"seconds": 5.02
+},
+{
+"set": "SONAR",
+"id": "SONAR_xTTS_3526_49",
+"fake": 1,
+"system": "xTTS",
+"variant": "phone call (AMR 12.2 kbps)",
+"score": -6.176,
+"verdict": "fake",
+"seconds": 5.48
+},
+{
+"set": "SONAR",
+"id": "SONAR_xTTS_3526_47",
+"fake": 1,
+"system": "xTTS",
+"variant": "phone call (AMR 12.2 kbps)",
+"score": -5.157,
+"verdict": "fake",
+"seconds": 6.28
+},
+{
+"set": "SONAR",
+"id": "SONAR_xTTS_3526_5",
+"fake": 1,
+"system": "xTTS",
+"variant": "phone call (AMR 12.2 kbps)",
+"score": -7.043,
+"verdict": "fake",
+"seconds": 5.76
+},
+{
+"set": "SONAR",
+"id": "SONAR_xTTS_3526_44",
+"fake": 1,
+"system": "xTTS",
+"variant": "phone call (AMR 12.2 kbps)",
+"score": -5.905,
+"verdict": "fake",
+"seconds": 6.1
+},
+{
+"set": "SONAR",
+"id": "SONAR_OpenAI_shimmer_37",
+"fake": 1,
+"system": "OpenAI",
+"variant": "phone call (AMR 12.2 kbps)",
+"score": -2.753,
+"verdict": "fake",
+"seconds": 3.54
+},
+{
+"set": "SONAR",
+"id": "SONAR_OpenAI_shimmer_39",
+"fake": 1,
+"system": "OpenAI",
+"variant": "phone call (AMR 12.2 kbps)",
+"score": -6.888,
+"verdict": "fake",
+"seconds": 3.68
+},
+{
+"set": "SONAR",
+"id": "SONAR_OpenAI_shimmer_42",
+"fake": 1,
+"system": "OpenAI",
+"variant": "phone call (AMR 12.2 kbps)",
+"score": -3.596,
+"verdict": "fake",
+"seconds": 4.0
+},
+{
+"set": "SONAR",
+"id": "SONAR_OpenAI_shimmer_44",
+"fake": 1,
+"system": "OpenAI",
+"variant": "phone call (AMR 12.2 kbps)",
+"score": -3.912,
+"verdict": "fake",
+"seconds": 3.2
+},
+{
+"set": "SONAR",
+"id": "SONAR_OpenAI_fable_13",
+"fake": 1,
+"system": "OpenAI",
+"variant": "phone call (AMR 12.2 kbps)",
+"score": -1.683,
+"verdict": "unsure",
+"seconds": 3.96
+},
+{
+"set": "SONAR",
+"id": "SONAR_OpenAI_fable_0",
+"fake": 1,
+"system": "OpenAI",
+"variant": "phone call (AMR 12.2 kbps)",
+"score": -4.343,
+"verdict": "fake",
+"seconds": 3.68
+},
+{
+"set": "SONAR",
+"id": "SONAR_OpenAI_fable_1",
+"fake": 1,
+"system": "OpenAI",
+"variant": "phone call (AMR 12.2 kbps)",
+"score": -0.003,
+"verdict": "unsure",
+"seconds": 3.18
+},
+{
+"set": "SONAR",
+"id": "SONAR_OpenAI_fable_16",
+"fake": 1,
+"system": "OpenAI",
+"variant": "phone call (AMR 12.2 kbps)",
+"score": -5.15,
+"verdict": "fake",
+"seconds": 3.84
+},
+{
+"set": "SONAR",
+"id": "SONAR_OpenAI_echo_11",
+"fake": 1,
+"system": "OpenAI",
+"variant": "phone call (AMR 12.2 kbps)",
+"score": -3.023,
+"verdict": "fake",
+"seconds": 4.96
+},
+{
+"set": "SONAR",
+"id": "SONAR_OpenAI_echo_10",
+"fake": 1,
+"system": "OpenAI",
+"variant": "phone call (AMR 12.2 kbps)",
+"score": -1.979,
+"verdict": "unsure",
+"seconds": 5.22
+},
+{
+"set": "SONAR",
+"id": "SONAR_OpenAI_echo_14",
+"fake": 1,
+"system": "OpenAI",
+"variant": "phone call (AMR 12.2 kbps)",
+"score": -2.585,
+"verdict": "fake",
+"seconds": 4.98
+},
+{
+"set": "SONAR",
+"id": "SONAR_OpenAI_echo_16",
+"fake": 1,
+"system": "OpenAI",
+"variant": "phone call (AMR 12.2 kbps)",
+"score": -0.728,
+"verdict": "unsure",
+"seconds": 5.24
+},
+{
+"set": "SONAR",
+"id": "SONAR_xTTS_7021_13",
+"fake": 1,
+"system": "xTTS",
+"variant": "phone call (AMR 12.2 kbps)",
+"score": -8.225,
+"verdict": "fake",
+"seconds": 5.96
+},
+{
+"set": "SONAR",
+"id": "SONAR_xTTS_7021_10",
+"fake": 1,
+"system": "xTTS",
+"variant": "phone call (AMR 12.2 kbps)",
+"score": -7.228,
+"verdict": "fake",
+"seconds": 5.3
+}
+]

@@ -1,0 +1,81 @@
+{
+  "model_revision": "6384969251dd481728f815aff38bc26b76b4a545",
+  "edges": [
+    -7,
+    -6,
+    -5,
+    -4,
+    -3,
+    -2.5,
+    -2,
+    -1.5,
+    -1,
+    -0.5,
+    0,
+    0.5,
+    1,
+    1.5,
+    2,
+    3
+  ],
+  "fake_pct": [
+    98.5,
+    97.2,
+    97.2,
+    96.9,
+    95.2,
+    92.4,
+    88.1,
+    80.8,
+    64.7,
+    41.3,
+    21.6,
+    14.5,
+    5.5,
+    2.1,
+    1.1,
+    0.4,
+    0.0
+  ],
+  "bands": {
+    "fake": 90,
+    "real": 10
+  },
+  "per_benchmark": {
+    "InTheWild": {
+      "clips": 31779,
+      "real_called_fake_pct": 0.08,
+      "real_unsure_pct": 4.26,
+      "fake_called_real_pct": 0.36,
+      "fake_unsure_pct": 1.9
+    },
+    "SONAR": {
+      "clips": 3948,
+      "real_called_fake_pct": 0.0,
+      "real_unsure_pct": 0.44,
+      "fake_called_real_pct": 1.49,
+      "fake_unsure_pct": 8.66
+    },
+    "DeepVoice": {
+      "clips": 5053,
+      "real_called_fake_pct": 0.0,
+      "real_unsure_pct": 3.03,
+      "fake_called_real_pct": 0.36,
+      "fake_unsure_pct": 5.29
+    },
+    "ASVspoof5": {
+      "clips": 680774,
+      "real_called_fake_pct": 10.98,
+      "real_unsure_pct": 17.2,
+      "fake_called_real_pct": 0.25,
+      "fake_unsure_pct": 6.18
+    },
+    "VoiceWukong_Std": {
+      "clips": 21200,
+      "real_called_fake_pct": 0.03,
+      "real_unsure_pct": 0.09,
+      "fake_called_real_pct": 0.84,
+      "fake_unsure_pct": 2.74
+    }
+  }
+}

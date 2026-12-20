@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Voice Check: is this voice real or AI?</title>
+<meta name="description" content="Upload or record a voice note and see whether it sounds like a real person or an AI-generated voice. Free, based on the AASIST4 research paper.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://is-this-voice-real.vercel.app/">
+<meta property="og:title" content="Is this voice real?">
+<meta property="og:description" content="Check whether a voice note sounds real or AI-generated. Free, no sign-up.">
+<meta property="og:image" content="https://is-this-voice-real.vercel.app/card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://is-this-voice-real.vercel.app/">
+<link rel="stylesheet" href="/style.css">
+<link rel="icon" href="/icon.svg">
+<script src="/app.js" defer></script>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Is this voice real?</h1>
+    <p>Got a suspicious voice note? Add it here to see whether it sounds like a person or an AI-generated voice.</p>
+  </header>
+
+  <section id="input" aria-label="Add a clip">
+    <label id="drop" for="file">
+      <strong>Choose an audio file</strong>
+      <span>or drop one here. MP3, M4A, WAV, OGG or a video, up to 15 MB.</span>
+      <input type="file" id="file" accept="audio/*,video/mp4,video/webm,video/quicktime,.opus,.ogg,.amr,.m4a">
+    </label>
+    <button type="button" id="record">Record a clip</button>
+    <p class="samples">No clip handy? Try <button type="button" class="link" data-sample="human">a real voice</button>
+      or <button type="button" class="link" data-sample="ai">an AI voice</button>.</p>
+    <p class="note">Your audio is sent to our server, checked, and deleted straight away. Only the first minute is used.</p>
+  </section>
+
+  <p id="status" role="status" hidden></p>
+  <p id="error" role="alert" hidden></p>
+
+  <section id="result" aria-label="Result" tabindex="-1" hidden>
+    <h2 id="verdict"></h2>
+    <p id="meaning"></p>
+    <div id="scale" aria-hidden="true"><i id="marker"></i></div>
+    <div class="ends" aria-hidden="true"><span>Sounds real</span><span>Can’t tell</span><span>Sounds AI</span></div>
+    <p id="odds"></p>
+    <p id="short" hidden>This clip is short. Four seconds or more of speech gives a steadier answer.</p>
+    <audio id="player" controls></audio>
+    <p id="advice"><strong>If someone is asking for money or a code,</strong> don’t rely on this result. Hang up and call the person back on a number you already have.</p>
+    <div class="actions">
+      <button type="button" id="again">Check another clip</button>
+      <button type="button" id="share">Share this tool</button>
+    </div>
+    <p id="feedback">Was this useful?
+      <button type="button" class="link" data-event="useful">Yes</button>
+      <button type="button" class="link" data-event="not_useful">No</button></p>
+    <p id="thanks" role="status" hidden>Thanks, noted.</p>
+  </section>
+
+  <section class="about">
+    <h2>How far to trust it</h2>
+    <p>The detector listens for traces that speech generators leave behind. It doesn’t recognise who is speaking, and it can be wrong in both directions.</p>
+    <ul>
+      <li><strong>Real voices can get flagged.</strong> On the hardest public test, about 1 in 9 real clips were called AI.</li>
+      <li><strong>Voice notes are harder.</strong> Messaging apps compress audio. When we compressed 100 test clips the same way, “can’t tell” went from 3 clips to 13. Use the original file if you have it.</li>
+      <li><strong>Some AI voices get through.</strong> The authors report more mistakes on commercial generators such as OpenAI and ElevenLabs.</li>
+      <li><strong>It wasn’t built for</strong> singing, music, sound effects, a recording played over a speaker, or clips where only a few words were faked.</li>
+    </ul>
+    <p>Don’t use it as the only basis for a decision about someone.</p>
+
+    <h2>The research behind it</h2>
+    <p>This page runs <a href="https://arxiv.org/abs/2612.23279">AASIST4</a>, a detector by Kirill Borodin, Maxim Maslov, Vasilii Kudryavtsev, German Berezin, Ksenia Lysikova, Nikita Vasiliev, Ivan Viakhirev and Grach Mkrtchian, trained on 26,000 hours of audio in more than 40 languages.
+      The <a href="https://github.com/lab260ai/AASIST4">code</a> and <a href="https://huggingface.co/lab260/AASIST4">model</a> are theirs, shared under <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>. This page is an independent, free, non-commercial demo; the authors haven’t endorsed it. We added the three-way verdict and the “out of 100” figure, worked out from their published test scores.</p>
+    <p>Example clips: the real voice is a LibriVox volunteer from <a href="https://www.openslr.org/12">LibriSpeech</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, converted to MP3); the AI voice was made with <a href="https://huggingface.co/rhasspy/piper-voices">Piper</a>.</p>
+    <p>Want more research papers turned into tools like this? <button type="button" class="link" data-event="want_more">Yes, make more</button><span id="more-thanks" role="status" hidden>Thanks, noted.</span></p>
+  </section>
+</main>
+</body>
+</html>

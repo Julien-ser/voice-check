@@ -1,0 +1,21 @@
+[Unit]
+Description=Voice Check mini-site (AASIST4, CPU)
+After=network-online.target
+
+[Service]
+WorkingDirectory=%h/voice-check
+ExecStart=%h/.local/share/paper-to-product/venv/bin/uvicorn server:app --host 127.0.0.1 --port 5070 --no-access-log --no-proxy-headers
+Environment=HF_HUB_OFFLINE=1 PYTHONDONTWRITEBYTECODE=1
+# Strangers' files get decoded here: hide the rest of the home folder.
+TemporaryFileSystem=%h
+BindReadOnlyPaths=%h/voice-check %h/.local/share/uv/python
+BindPaths=%h/.local/share/paper-to-product
+PrivateTmp=yes
+NoNewPrivileges=yes
+MemoryMax=5G
+CPUWeight=50
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=default.target
